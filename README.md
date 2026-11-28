@@ -1,4 +1,4 @@
-# Local Dev Workstation
+# Localworkstation
 
 A technical blog exploring **Technology, Infrastructure, AI and Open Source**.
 
