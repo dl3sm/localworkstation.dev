@@ -1,4 +1,4 @@
-# Local Dev Workstation
+# _LOCAL>🖥️
 
 **Technology, Infrastructure, AI and Open Source.**
 
