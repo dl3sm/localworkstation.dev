@@ -1,1 +1,13 @@
-/* Add site-wide custom styles here. */
+/* Localworkstation visual identity */
+
+.md-header__button.md-logo {
+  display: inline-grid;
+  place-items: center;
+}
+
+.md-header__title,
+.md-header__topic,
+.md-source__repository,
+.md-footer-meta__inner {
+  letter-spacing: 0;
+}
