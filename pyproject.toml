@@ -1,7 +1,7 @@
 [project]
-name = "local-workstation-dev"
+name = "localworkstation"
 version = "0.1.0"
-description = "Local Workstation Dot Dev"
+description = "Localworkstation"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
