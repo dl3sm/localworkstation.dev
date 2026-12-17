@@ -1,5 +1,12 @@
 [project]
-site_name = "_LOCAL>🖥️"
+site_name = "Localworkstation"
 site_description = "Exploring Technology, Infrastructure, AI and Open Source."
 site_url = "https://localworkstation.dev/"
 site_author = "Nossam"
+extra_css = ["stylesheets/brand.css"]
+
+[project.theme]
+logo = "assets/images/logo-default.png"
+favicon = "assets/images/icon-default.png"
+
+[project.theme.palette]
