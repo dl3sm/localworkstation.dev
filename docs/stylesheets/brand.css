@@ -1,4 +1,4 @@
-/* Show the brand lockup even when the theme hides its logo on mobile. */
+/* Keep the brand visible in the compact header. */
 .md-header .md-header__button.md-logo {
   display: inline-flex;
   align-items: center;
@@ -8,13 +8,12 @@
 .md-header .md-header__button.md-logo img {
   content: url('../assets/images/logo-tagline-default.png');
   width: auto;
-  height: clamp(1.75rem, 8vw, 2.25rem);
+  height: clamp(2rem, 8vw, 2.75rem);
   max-width: 48vw;
   object-fit: contain;
 }
 
-/* Keep the site name accessible without repeating it next to the artwork.
-   The second topic (the current page title) is not affected. */
+/* Keep the site name accessible without repeating it beside the logo. */
 .md-header__title .md-header__topic:first-child .md-ellipsis {
   position: absolute;
   width: 1px;
@@ -25,8 +24,14 @@
   white-space: nowrap;
 }
 
-@media (prefers-color-scheme: dark) {
-  .md-header .md-header__button.md-logo img {
-    content: url('../assets/images/logo-tagline-dark.png');
-  }
+.brand-hero {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Follow the rendered site palette, rather than the OS preference. */
+[data-md-color-scheme='slate'] .md-header .md-header__button.md-logo img,
+[data-md-color-scheme='slate'] .brand-hero {
+  content: url('../assets/images/logo-tagline-dark.png');
 }
