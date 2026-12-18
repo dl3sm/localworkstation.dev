@@ -1,15 +1,13 @@
-/* Show the brand lockup even when the theme hides its logo on mobile. */
+/* Keep the wordmark visible even when the theme hides its logo on mobile. */
 .md-header .md-header__button.md-logo {
   display: inline-flex;
   align-items: center;
-  flex-shrink: 0;
 }
 
 .md-header .md-header__button.md-logo img {
-  content: url('../assets/images/logo-tagline-default.png');
   width: auto;
-  height: clamp(1.75rem, 8vw, 2.25rem);
-  max-width: 48vw;
+  height: clamp(1.5rem, 6vw, 2rem);
+  max-width: 38vw;
   object-fit: contain;
 }
 
@@ -26,7 +24,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  .md-header .md-header__button.md-logo img {
-    content: url('../assets/images/logo-tagline-dark.png');
+  .md-header__button.md-logo img {
+    content: url('../assets/images/logo-dark.png');
   }
 }
